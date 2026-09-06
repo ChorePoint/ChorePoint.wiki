@@ -1,9 +1,9 @@
 # Website
 
-## Dashboard
+## Dashboard Tab
 
 * Display all kids at the top
-  * Allow them to be clicked on to act as a filter
+  * Allow them to be clicked on to act as a filter for statistics
 * Display basic statistics about kids and chores
   * Chores completed
   * Current streak
@@ -28,3 +28,20 @@ It should be implemented after first version. This is a useful feature as that i
 **Quick action for giving bonuses**
 This should not be implemented in first version. Provides little value.
 
+
+## Chores Tab
+
+* Display all kids at the top
+  * Allow them to be clicked on to act as a filter
+* A + button to add new chores
+* A filter for chores by frequency (All, Daily, Weekly, Bonus)
+* All chores separated by frequency
+  * Display assigned kids
+  * Display Active / Inactive indicator
+  * Display total points
+  * Display icon
+  * Display title
+  * Quick actions button
+    * Change chore active / inactive
+    * Edit
+    * Delete
